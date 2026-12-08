@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080514">
+<title>Patch Uploader — iOS</title>
+<style>
+:root{--bg:#070411;--panel:#15102e;--line:#292052;--muted:#a49bbd;--green:#00e58b;--purple:#a63cff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 0%,#211044 0,#090516 48%,#05030d 100%);color:#f8f5ff;font-family:Inter,system-ui,-apple-system,Arial,sans-serif;min-height:100vh}
+header{height:76px;border-bottom:1px solid #292044;display:flex;align-items:center;justify-content:space-between;padding:0 22px;letter-spacing:.08em;font-weight:800}
+header span{color:var(--green)}main{width:min(680px,calc(100% - 32px));margin:34px auto 60px}
+.safe{display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border:1px solid #087e60;border-radius:9px;color:var(--green);font-weight:800;letter-spacing:.12em;background:#06251e;margin-bottom:28px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--green);box-shadow:0 0 14px var(--green)}
+.card{background:linear-gradient(145deg,#1a1237,#100b25);border:1px solid var(--line);border-radius:18px;padding:25px;margin-bottom:22px;box-shadow:0 16px 45px #0005}
+.app{display:flex;align-items:center;gap:22px}.app img{width:116px;height:116px;object-fit:contain;border-radius:22px;background:#21183b}
+h1{font-size:30px;margin:0 0 7px}.sub{color:var(--muted);line-height:1.7}.details{margin-top:18px;color:var(--muted);font-size:14px}
+.center{text-align:center}.center h2{font-size:25px;margin:4px 0 8px}.size{color:var(--muted);margin-bottom:25px}
+a.btn{display:block;text-decoration:none;border-radius:14px;padding:18px 16px;margin:14px auto;max-width:360px;font-size:18px;font-weight:900;letter-spacing:.12em}
+.install{background:linear-gradient(100deg,#b13dff,#8035d6);color:white;box-shadow:0 8px 25px #9d35ff45}
+.download{background:linear-gradient(100deg,#00e69a,#00bd72);color:#04130e}
+.note{font-size:12px;color:#9288aa;line-height:1.6;margin:18px auto 0;max-width:450px}
+footer{text-align:center;color:#786f91;font-size:12px;padding:15px}
+@media(max-width:480px){.app{gap:14px}.app img{width:88px;height:88px}h1{font-size:24px}.card{padding:20px}}
+</style>
+</head>
+<body>
+<header><div>PATCH<span>UPLOADER</span></div><div style="font-size:12px;color:#aaa">iOS APP</div></header>
+<main>
+  <div class="safe"><i class="dot"></i> SIGNED APP</div>
+  <section class="card">
+    <div class="app">
+      <img src="assets/app-icon.png" alt="Patch Uploader app icon">
+      <div><h1>Patch Uploader</h1><div class="sub">iOS application<br>Version 1.0.0 · Build 6</div></div>
+    </div>
+    <div class="details">Bundle ID: win.mirwani.patcher<br>Requires iOS 15.0 or later</div>
+  </section>
+  <section class="card center">
+    <h2>PATCH UPLOADER</h2>
+    <div class="size">IPA · 2.30 MB</div>
+    <a class="btn install" href="itms-services://?action=download-manifest&url=https%3A%2F%2FYOUR-DOMAIN.example%2Fmanifest.plist">INSTALL</a>
+    <a class="btn download" href="PakPatcher.ipa">DOWNLOAD IPA</a>
+    <p class="note">Install works on compatible iPhones and iPads only when the IPA is correctly signed and the provisioning profile authorizes that device or distribution method. Host this page, the IPA, manifest.plist and app icon over HTTPS.</p>
+  </section>
+</main>
+<footer>Patch Uploader · iOS distribution page</footer>
+</body></html>
